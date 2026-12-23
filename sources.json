@@ -1,0 +1,137 @@
+{
+  "world_bank_queries": [
+    {
+      "query": "cambodia rice agriculture irrigation",
+      "folder": "agriculture/RICE_WET"
+    },
+    {
+      "query": "cambodia climate smart agriculture sustainable crop yield",
+      "folder": "agriculture/RICE_WET"
+    },
+    {
+      "query": "cambodia agriculture cassava pepper crops",
+      "folder": "agriculture"
+    },
+    {
+      "query": "cambodia climate change drought weather",
+      "folder": "weather"
+    },
+    {
+      "query": "cambodia mekong tonle sap flood risk",
+      "folder": "flood"
+    },
+    {
+      "query": "cambodia coastal fisheries marine",
+      "folder": "marine"
+    }
+  ],
+  "hdx_queries": [
+    {
+      "query": "cambodia flood climate disaster",
+      "folder": "flood"
+    },
+    {
+      "query": "cambodia agriculture drought rainfall",
+      "folder": "agriculture"
+    }
+  ],
+  "odc_queries": [
+    {
+      "query": "rice agriculture cambodia",
+      "folder": "agriculture/RICE_WET"
+    },
+    {
+      "query": "flood mekong tonle sap cambodia",
+      "folder": "flood"
+    },
+    {
+      "query": "climate change weather drought cambodia",
+      "folder": "weather"
+    },
+    {
+      "query": "coastal fisheries marine cambodia",
+      "folder": "marine"
+    }
+  ],
+  "odm_queries": [
+    {
+      "query": "cambodia mekong tonle sap flood drought",
+      "folder": "flood"
+    },
+    {
+      "query": "cambodia rice agriculture irrigation climate",
+      "folder": "agriculture/RICE_WET"
+    }
+  ],
+  "openalex_queries": [
+    {
+      "query": "cambodia rice agriculture irrigation yield",
+      "folder": "agriculture/RICE_WET"
+    },
+    {
+      "query": "cambodia sustainable agriculture climate smart farming yield",
+      "folder": "agriculture"
+    },
+    {
+      "query": "cambodia crop resilience climate change adaptation farmers",
+      "folder": "agriculture"
+    },
+    {
+      "query": "cambodia climate change drought rainfall agriculture",
+      "folder": "weather"
+    },
+    {
+      "query": "cambodia mekong tonle sap flood risk",
+      "folder": "flood"
+    },
+    {
+      "query": "cambodia coastal fisheries climate adaptation",
+      "folder": "marine"
+    },
+    {
+      "query": "cambodia kampot pepper cultivation climate soil",
+      "folder": "agriculture/PEPPER"
+    },
+    {
+      "query": "cambodia cassava maize corn farming drought yield",
+      "folder": "agriculture/CASSAVA"
+    },
+    {
+      "query": "cambodia dry season rice irrigation water management",
+      "folder": "agriculture/RICE_DRY"
+    },
+    {
+      "query": "cambodia rice pest disease blast brown planthopper management",
+      "folder": "agriculture/RICE_WET"
+    },
+    {
+      "query": "cambodia el nino monsoon rainfall variability agriculture",
+      "folder": "weather"
+    },
+    {
+      "query": "phnom penh air pollution pm2.5 urban heat climate cambodia",
+      "folder": "health"
+    }
+  ],
+  "europepmc_queries": [
+    {
+      "query": "Cambodia rice drought irrigation yield",
+      "folder": "agriculture/RICE_WET"
+    },
+    {
+      "query": "Cambodia heatwave climate change health air quality",
+      "folder": "health"
+    },
+    {
+      "query": "Cambodia Mekong flood climate adaptation",
+      "folder": "flood"
+    }
+  ],
+  "web_pages": [
+    {
+      "url": "https://opendevelopmentcambodia.net/topics/agriculture-and-fishing/",
+      "folder": "agriculture"
+    }
+  ],
+  "direct_pdfs": []
+}
