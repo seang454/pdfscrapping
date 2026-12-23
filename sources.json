@@ -23,6 +23,14 @@
     {
       "query": "cambodia coastal fisheries marine",
       "folder": "marine"
+    },
+    {
+      "query": "cambodia water resources irrigation disaster risk",
+      "folder": "flood"
+    },
+    {
+      "query": "cambodia rural agriculture food security maize vegetables",
+      "folder": "agriculture/VEGETABLES"
     }
   ],
   "hdx_queries": [
@@ -111,6 +119,38 @@
     {
       "query": "phnom penh air pollution pm2.5 urban heat climate cambodia",
       "folder": "health"
+    },
+    {
+      "query": "cambodia vegetable horticulture farming pest irrigation",
+      "folder": "agriculture/VEGETABLES"
+    },
+    {
+      "query": "cambodia maize corn upland crops soil fertility fertilizer",
+      "folder": "agriculture/CORN"
+    },
+    {
+      "query": "cambodia soil fertility nitrogen phosphorus organic fertilizer rice",
+      "folder": "agriculture/RICE_WET"
+    },
+    {
+      "query": "cambodia mekong river hydrology hydropower dam sediment tonle sap",
+      "folder": "flood"
+    },
+    {
+      "query": "cambodia tropical cyclone typhoon storm extreme weather flood",
+      "folder": "weather"
+    },
+    {
+      "query": "cambodia dengue heat stress climate change public health",
+      "folder": "health"
+    },
+    {
+      "query": "battambang kampong thom takeo agriculture irrigation climate cambodia",
+      "folder": "agriculture"
+    },
+    {
+      "query": "gulf of thailand cambodia sihanoukville koh kong coastal wave mangrove",
+      "folder": "marine"
     }
   ],
   "europepmc_queries": [

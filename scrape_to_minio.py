@@ -37,7 +37,7 @@ MINIO_BUCKET = os.getenv("MINIO_BUCKET", "weather-knowledge")
 MINIO_SECURE = os.getenv("MINIO_SECURE", "false").lower() == "true"
 
 MAX_PDFS_PER_SOURCE = int(os.getenv("MAX_PDFS_PER_SOURCE", "200"))
-TARGET_TOTAL_PDFS = int(os.getenv("TARGET_TOTAL_PDFS", "5000"))
+TARGET_TOTAL_PDFS = int(os.getenv("TARGET_TOTAL_PDFS", "2500"))
 CONCURRENCY = int(os.getenv("CONCURRENCY", "12"))
 TIMEOUT = int(os.getenv("REQUEST_TIMEOUT_SEC", "20"))
 DELAY_SEC = float(os.getenv("REQUEST_DELAY_SEC", "0.0"))
